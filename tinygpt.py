@@ -93,7 +93,7 @@ for step in range(epochs):
     if step % 300 == 0:
         print(f"Step {step}, loss={loss.item():.4f}")
 
-context = torch.tensor([sp.encode("MotoGP adalah")], dtype=torch.long)
+context = torch.tensor([sp.encode("Jaringan komputer adalah")], dtype=torch.long)
 out = model.generate(context, max_new_tokens=100)
 print("Generated text (BPE):")
 print(sp.decode(out[0].tolist()))
@@ -141,7 +141,7 @@ for step in range(epochs):
     if step % 300 == 0:
         print(f"Step {step}, loss={loss.item():.4f}")
 
-context2 = torch.tensor([sp2.encode("MotoGP adalah")], dtype=torch.long)
+context2 = torch.tensor([sp2.encode("Jaringan komputer adalah")], dtype=torch.long)
 out2 = model2.generate(context2, max_new_tokens=100)
 print("Generated text (Unigram):")
 print(sp2.decode(out2[0].tolist()))
@@ -185,7 +185,7 @@ for step in range(epochs):
     if step % 300 == 0:
         print(f"Step {step}, loss={loss.item():.4f}")
 
-context3 = torch.tensor([encode3("MotoGP adalah")], dtype=torch.long)
+context3 = torch.tensor([encode3("Jaringan komputer adalah")], dtype=torch.long)
 out3 = model3.generate(context3, max_new_tokens=100)
 print("Generated text (Char):")
 print(decode3(out3[0].tolist()))
